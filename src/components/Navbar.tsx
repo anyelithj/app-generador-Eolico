@@ -15,7 +15,7 @@ export default function Navbar() {
 
         <a href="/" className="flex items-center gap-3">
           <img src="/images/logo.svg" alt="Logo" className="h-8 w-8" />
-          <span className="font-semibold text-xl">Eólico Simulator</span>
+          <span className="font-semibold text-xl">Aerogenerador de Arquimides</span>
         </a>
 
         <nav className="hidden md:flex gap-4">
